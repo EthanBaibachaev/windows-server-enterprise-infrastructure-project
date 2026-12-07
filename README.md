@@ -46,7 +46,7 @@ Built a multi-server Windows environment for **centralized identity, name resolu
 
 ## 📸 Screenshot Evidence
 
-> 💾 **[Download Screenshots PDF](docs/windows-server-enterprise-infrastructure-project-screenshots.pdf)**
+> 💾 **[Download Screenshots PDF](Docs/windows-server-enterprise-infrastructure-project-screenshots.pdf)**
 
 The PDF shows server deployment, domain promotion, password-policy verification, DHCP configuration, DNS forwarding, storage configuration, iSCSI connection, Hyper-V and replica setup, and WSUS configuration.
 
